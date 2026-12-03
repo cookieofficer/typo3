@@ -1,0 +1,16 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  DataWolves\CookieOfficer\:
+    resource: '../Classes/*'
+
+  # Middleware i element treści tworzy TYPO3 sam (GeneralUtility::makeInstance),
+  # więc muszą być publiczne w kontenerze.
+  DataWolves\CookieOfficer\Middleware\SnippetMiddleware:
+    public: true
+
+  DataWolves\CookieOfficer\Frontend\DeclarationElement:
+    public: true

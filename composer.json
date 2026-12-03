@@ -1,0 +1,39 @@
+{
+	"name": "datawolves/cookieofficer",
+	"type": "typo3-cms-extension",
+	"description": "CookieOfficer - Cookie banner adapted to GDPR, CCPA and other regulations. Google Consent Mode v2 integration. Automatic cookie scanning and blocking. Free plan available. Setup in minutes.",
+	"version": "1.0.0",
+	"license": "GPL-2.0-or-later",
+	"homepage": "https://cookieofficer.com",
+	"keywords": ["TYPO3", "extension", "cookies", "consent", "gdpr", "rodo", "cookie banner", "consent mode"],
+	"authors": [
+		{
+			"name": "CookieOfficer",
+			"homepage": "https://cookieofficer.com",
+			"role": "Developer"
+		}
+	],
+	"support": {
+		"docs": "https://cookieofficer.com/help/implementation/setting-up-cookieofficer-on-typo3",
+		"email": "contact@cookieofficer.com"
+	},
+	"require": {
+		"php": "^8.2",
+		"typo3/cms-core": "^13.4 || ^14.3",
+		"typo3/cms-backend": "^13.4 || ^14.3",
+		"typo3/cms-frontend": "^13.4 || ^14.3"
+	},
+	"autoload": {
+		"psr-4": {
+			"DataWolves\\CookieOfficer\\": "Classes/"
+		}
+	},
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "cookieofficer",
+			"Package": {
+				"providesPackages": {}
+			}
+		}
+	}
+}

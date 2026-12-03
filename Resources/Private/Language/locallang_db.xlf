@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Plik generowany: integrations/typo3/scripts/build-xlf.mjs (źródło: teksty.mjs). Nie edytuj ręcznie. -->
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cookieofficer/Resources/Private/Language/locallang_db.xlf" date="2026-11-21T00:00:00Z" product-name="cookieofficer">
+		<header/>
+		<body>
+			<trans-unit id="group" resname="group">
+				<source>CookieOfficer</source>
+			</trans-unit>
+			<trans-unit id="declaration.title" resname="declaration.title">
+				<source>Cookie declaration</source>
+			</trans-unit>
+			<trans-unit id="declaration.description" resname="declaration.description">
+				<source>The cookie table of your CookieOfficer project. The table is filled in by the scan.</source>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>

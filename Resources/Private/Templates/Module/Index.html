@@ -1,0 +1,301 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:comment>
+    Ekran rozszerzenia CookieOfficer. Układ, klasy i teksty jak we wtyczce WP 1.0.0
+    (cookieofficer_render_settings(), PRZEWODNIK rozdział 4). Fluid escapuje każdą zmienną.
+    Bez inline JS: potwierdzenie „Rozłącz” to okno TYPO3 (.t3js-modal-trigger), ścieżki
+    w stanie niepodłączonym przełącza sam CSS na polach radio.
+</f:comment>
+<f:layout name="Module" />
+
+<f:section name="Content">
+<div class="co-wrap">
+    <f:if condition="{multi} && {site}">
+        <div class="co-wf"><a class="co-plain" href="{allSitesUrl}">← {l.sites.all}</a></div>
+    </f:if>
+    <div class="co-shell">
+        <div class="co-top">
+            <span class="co-brand"><f:render section="Logo" /><span class="co-wordmark">Cookie<span class="co-wm-officer">Officer</span></span></span>
+            <f:if condition="{site}">
+                <f:if condition="{site.connected}">
+                    <f:then><span class="co-badge co-badge--on">{site.badge}</span></f:then>
+                    <f:else><span class="co-badge">{l.badge.disconnected}</span></f:else>
+                </f:if>
+            </f:if>
+            <span class="co-top-links">
+                <f:render section="ExternalLink" arguments="{url: links.partner, label: l.top.partner, class: 'co-link-btn co-link-btn--soft', arrow: 'blue', title: l.top.partnerTitle, l: l}" />
+                <f:render section="ExternalLink" arguments="{url: links.panel, label: l.top.panel, class: 'co-link-btn', arrow: 'ink', l: l}" />
+            </span>
+        </div>
+
+        <f:if condition="{site.connected}">
+            <h1 class="co-sr">CookieOfficer</h1>
+            <nav class="co-tabs" aria-label="CookieOfficer">
+                <f:if condition="{site.tab} == 'settings'">
+                    <f:then>
+                        <a class="co-tab" href="{site.urls.overview}">{l.tab.overview}</a>
+                        <a class="co-tab is-active" href="{site.urls.settings}" aria-current="page">{l.tab.settings}</a>
+                    </f:then>
+                    <f:else>
+                        <a class="co-tab is-active" href="{site.urls.overview}" aria-current="page">{l.tab.overview}</a>
+                        <a class="co-tab" href="{site.urls.settings}">{l.tab.settings}</a>
+                    </f:else>
+                </f:if>
+            </nav>
+        </f:if>
+
+        <div class="co-body">
+            <f:if condition="{alert}">
+                <f:if condition="{alert.ok}">
+                    <f:then><div class="co-alert co-alert--ok" role="status">{alert.text}</div></f:then>
+                    <f:else><div class="co-alert co-alert--bad" role="alert">{alert.text}</div></f:else>
+                </f:if>
+            </f:if>
+
+            <f:if condition="{site}">
+                <f:then>
+                    <f:if condition="{site.connected}">
+                        <f:then>
+                            <f:if condition="{site.tab} == 'settings'">
+                                <f:then><f:render section="Settings" arguments="{l: l, links: links, site: site, siteList: siteList, noSites: noSites, lookLink: lookLink}" /></f:then>
+                                <f:else><f:render section="Overview" arguments="{l: l, links: links, site: site, siteList: siteList, noSites: noSites, lookLink: lookLink}" /></f:else>
+                            </f:if>
+                        </f:then>
+                        <f:else><f:render section="Connect" arguments="{l: l, links: links, site: site, siteList: siteList, noSites: noSites, lookLink: lookLink}" /></f:else>
+                    </f:if>
+                </f:then>
+                <f:else><f:render section="SiteList" arguments="{l: l, links: links, site: site, siteList: siteList, noSites: noSites, lookLink: lookLink}" /></f:else>
+            </f:if>
+        </div>
+    </div>
+    <div class="co-foot">{l.foot.by} · <f:render section="ExternalLink" arguments="{url: links.docs, label: l.foot.docs, class: '', l: l}" /> · <f:render section="ExternalLink" arguments="{url: links.help, label: l.foot.help, class: '', l: l}" /> · <f:render section="ExternalLink" arguments="{url: links.feedback, label: l.foot.feedback, class: '', l: l}" /></div>
+</div>
+</f:section>
+
+<f:section name="SiteList">
+    <f:if condition="{noSites}">
+        <f:then><p class="co-lead">{l.sites.none}</p></f:then>
+        <f:else>
+            <div>
+                <h1>{l.sites.title}</h1>
+                <p class="co-lead">{l.sites.lead}</p>
+            </div>
+            <div class="co-box">
+                <div class="co-list co-list--flat">
+                    <f:for each="{siteList}" as="item">
+                        <div class="co-item co-item--site">
+                            <div>
+                                <div class="co-item-title">{item.title}</div>
+                                <div class="co-item-sub">{item.host}</div>
+                            </div>
+                            <f:if condition="{item.connected}">
+                                <f:then><span class="co-badge co-badge--on">{item.badge}</span></f:then>
+                                <f:else><span class="co-badge">{l.badge.disconnected}</span></f:else>
+                            </f:if>
+                            <a class="co-link-btn" href="{item.url}">{l.sites.choose}</a>
+                        </div>
+                    </f:for>
+                </div>
+            </div>
+        </f:else>
+    </f:if>
+</f:section>
+
+<f:section name="Connect">
+    <div>
+        <h1>{l.connect.title}</h1>
+        <p class="co-lead">{l.connect.lead}</p>
+    </div>
+    <div>
+        <input type="radio" name="co-path" id="co-path-new" class="co-radio" checked="checked" />
+        <input type="radio" name="co-path" id="co-path-have" class="co-radio" />
+        <div class="co-paths">
+            <label for="co-path-new" class="co-path co-path--new"><span class="co-dotradio" aria-hidden="true"></span><span><strong>{l.path.new}</strong><small>{l.path.newSub}</small></span></label>
+            <label for="co-path-have" class="co-path co-path--have"><span class="co-dotradio" aria-hidden="true"></span><span><strong>{l.path.have}</strong><small>{l.path.haveSub}</small></span></label>
+        </div>
+        <div class="co-steps co-steps--gap">
+            <div class="co-box co-stepcard co-stepcard--1">
+                <span class="co-num" aria-hidden="true">1</span>
+                <div>
+                    <div class="co-kicker">{site.stepOf1}</div>
+                    <h2>{l.step1.title}</h2>
+                    <p class="co-text">{site.step1Text.before}<f:if condition="{site.step1Text.value}"><span class="co-host">{site.step1Text.value}</span></f:if>{site.step1Text.after}</p>
+                    <f:render section="ExternalLink" arguments="{url: links.register, label: l.step1.button, class: 'co-btn co-btn--start', arrow: 'white', l: l}" />
+                </div>
+            </div>
+            <div class="co-box co-stepcard co-stepcard--2">
+                <span class="co-num" aria-hidden="true"><span class="co-on-new">2</span><span class="co-on-have">1</span></span>
+                <div>
+                    <div class="co-kicker co-on-new">{site.stepOf2}</div>
+                    <h2><label for="cookieofficer_project_id">{l.step2.label}</label></h2>
+                    <form method="post" action="{site.urls.connect}">
+                        <input type="hidden" name="site" value="{site.identifier}" />
+                        <div class="co-row">
+                            <input name="projectId" id="cookieofficer_project_id" type="text" value="" placeholder="co-1a2b3c4d5e6f7g8h9i0j" spellcheck="false" autocomplete="off" />
+                            <button type="submit" class="co-btn">{l.step2.button}</button>
+                        </div>
+                        <p class="co-help">{site.help.before}<f:render section="ExternalLink" arguments="{url: links.install, label: l.step2.helpLink, class: '', l: l}" />{site.help.after} <f:render section="ExternalLink" arguments="{url: links.idHelp, label: l.step2.idHelp, class: '', l: l}" /></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</f:section>
+
+<f:section name="Overview">
+    <div class="co-split">
+        <div class="co-box co-status">
+            <div class="co-box-head">
+                <h2 class="co-section">{l.status.title}</h2>
+                <f:if condition="{site.check}"><span class="co-when">{site.check.when}</span></f:if>
+            </div>
+            <div class="co-list">
+                <f:if condition="{site.check}">
+                    <f:then>
+                        <f:if condition="{site.check.error}">
+                            <f:then>
+                                <div class="co-item"><span class="co-tick co-tick--bad" aria-hidden="true"><f:render section="Mark" arguments="{ok: 0}" /></span><div class="co-item-sub co-item-sub--lead">{site.check.error}</div></div>
+                            </f:then>
+                            <f:else>
+                                <f:for each="{site.check.items}" as="item">
+                                    <div class="co-item">
+                                        <f:if condition="{item.ok}">
+                                            <f:then><span class="co-tick" aria-hidden="true"><f:render section="Mark" arguments="{ok: 1}" /></span></f:then>
+                                            <f:else><span class="co-tick co-tick--bad" aria-hidden="true"><f:render section="Mark" arguments="{ok: 0}" /></span></f:else>
+                                        </f:if>
+                                        <div>
+                                            <div class="co-item-title">{item.title}</div>
+                                            <div class="co-item-sub">{item.text}</div>
+                                        </div>
+                                    </div>
+                                </f:for>
+                            </f:else>
+                        </f:if>
+                    </f:then>
+                    <f:else>
+                        <div class="co-item"><div class="co-item-sub co-item-sub--lead">{l.status.lead}</div></div>
+                    </f:else>
+                </f:if>
+            </div>
+            <form method="post" action="{site.urls.check}" class="co-check-form">
+                <input type="hidden" name="site" value="{site.identifier}" />
+                <button type="submit" class="co-btn"><f:if condition="{site.check}"><f:then>{l.status.checkAgain}</f:then><f:else>{l.status.check}</f:else></f:if></button>
+            </form>
+        </div>
+        <div class="co-stack">
+            <div class="co-soft">
+                <div class="co-soft-title">{l.look.title}</div>
+                <p>{l.look.text}</p>
+                <f:render section="ExternalLink" arguments="{url: links.banner, label: lookLink, class: '', l: l}" />
+            </div>
+            <div class="co-box co-embed">
+                <h2 class="co-section">{l.extras.title}</h2>
+                <div class="co-list">
+                    <div class="co-item co-item--col">
+                        <div class="co-item-title">{l.decl.title}</div>
+                        <div class="co-item-sub">{l.decl.text} <f:render section="ExternalLink" arguments="{url: links.declHelp, label: l.decl.link, class: '', l: l}" /></div>
+                    </div>
+                    <div class="co-item co-item--col">
+                        <div class="co-item-title">{l.link.title}</div>
+                        <code class="co-chip">#cookieofficer-settings</code>
+                        <div class="co-item-sub">{site.linkText.before}<code>#cookieofficer-settings</code>{site.linkText.after}</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</f:section>
+
+<f:section name="Settings">
+    <div class="co-settings">
+        <h2 class="co-h2">{l.settings.title}</h2>
+        <label class="co-label" for="cookieofficer_project_id">{l.settings.idLabel}</label>
+        <div class="co-keyrow">
+            <f:comment>Zmiana ID od razu tutaj: wpisz nowe ID (albo wklej kod z panelu) i kliknij „Zmień”.</f:comment>
+            <form method="post" action="{site.urls.connect}" class="co-keyform">
+                <input type="hidden" name="site" value="{site.identifier}" />
+                <input type="hidden" name="tab" value="settings" />
+                <input name="projectId" id="cookieofficer_project_id" type="text" class="co-key" value="{site.projectId}" spellcheck="false" autocomplete="off" />
+                <button type="submit" class="co-link-btn">{l.settings.change}</button>
+            </form>
+            <form method="post" action="{site.urls.disconnect}">
+                <input type="hidden" name="site" value="{site.identifier}" />
+                <button type="submit" class="co-link-btn co-link-btn--danger t3js-modal-trigger" data-title="{l.settings.disconnect}" data-content="{l.settings.confirm}" data-severity="warning" data-button-ok-text="{l.settings.disconnect}" data-button-close-text="{l.settings.cancel}">{l.settings.disconnect}</button>
+            </form>
+        </div>
+        <form method="post" action="{site.urls.save}">
+            <input type="hidden" name="site" value="{site.identifier}" />
+            <div class="co-rows">
+                <div class="co-row-set">
+                    <div class="co-toggle-text">
+                        <label class="co-item-title" for="cookieofficer_gcm">Google Consent Mode v2</label>
+                        <div class="co-toggle-desc">{l.gcm.desc}</div>
+                    </div>
+                    <f:render section="Switch" arguments="{name: 'gcm', id: 'cookieofficer_gcm', on: site.gcm}" />
+                </div>
+                <f:comment>Opcje zaawansowane: stan domyślny każdego sygnału i wait_for_update. Zwinięte; pola w zamkniętym details i tak idą z formularzem.</f:comment>
+                <details class="co-adv">
+                    <summary>{l.adv.summary}</summary>
+                    <div class="co-adv-grid">
+                        <f:for each="{site.signals}" as="signal">
+                            <label class="co-adv-label" for="co_gcm_{signal.name}"><code>{signal.name}</code></label>
+                            <select name="signals[{signal.name}]" id="co_gcm_{signal.name}" class="co-adv-input">
+                                <f:if condition="{signal.granted}">
+                                    <f:then><option value="denied">denied</option><option value="granted" selected="selected">granted</option></f:then>
+                                    <f:else><option value="denied" selected="selected">denied</option><option value="granted">granted</option></f:else>
+                                </f:if>
+                            </select>
+                        </f:for>
+                        <label class="co-adv-label" for="co_gcm_wait_for_update"><code>wait_for_update</code> (ms)</label>
+                        <input name="signals[wait_for_update]" id="co_gcm_wait_for_update" type="number" min="100" step="100" class="co-adv-input" value="{site.wait}" />
+                    </div>
+                </details>
+                <div class="co-row-set">
+                    <div class="co-toggle-text">
+                        <label class="co-item-title" for="cookieofficer_hide_admins">{l.hideAdmins.title}</label>
+                        <div class="co-toggle-desc">{l.hideAdmins.desc}</div>
+                    </div>
+                    <f:render section="Switch" arguments="{name: 'hideAdmins', id: 'cookieofficer_hide_admins', on: site.hideAdmins}" />
+                </div>
+                <f:if condition="{site.multilingual}">
+                    <div class="co-row-set">
+                        <div class="co-toggle-text">
+                            <label class="co-item-title" for="cookieofficer_lang_sync">{l.lang.title}</label>
+                            <div class="co-toggle-desc">{l.lang.desc}</div>
+                        </div>
+                        <input type="hidden" name="langSyncShown" value="1" />
+                        <f:render section="Switch" arguments="{name: 'langSync', id: 'cookieofficer_lang_sync', on: site.langSync}" />
+                    </div>
+                </f:if>
+                <f:if condition="{site.debugUrl}">
+                    <div class="co-row-set">
+                        <div class="co-toggle-text">
+                            <div class="co-item-title">{l.debug.title}</div>
+                            <div class="co-toggle-desc">{l.debug.desc}</div>
+                        </div>
+                        <f:render section="ExternalLink" arguments="{url: site.debugUrl, label: l.debug.button, class: 'co-link-btn co-row-btn', arrow: 'ink', l: l}" />
+                    </div>
+                </f:if>
+            </div>
+            <p class="co-save"><button type="submit" class="co-btn">{l.settings.save}</button></p>
+        </form>
+    </div>
+</f:section>
+
+<f:section name="Switch">
+    <f:if condition="{on}">
+        <f:then><input name="{name}" id="{id}" type="checkbox" value="1" checked="checked" class="co-switch" role="switch" /></f:then>
+        <f:else><input name="{name}" id="{id}" type="checkbox" value="1" class="co-switch" role="switch" /></f:else>
+    </f:if>
+</f:section>
+
+<f:comment>Link zewnętrzny: nowa karta, rel="noopener noreferrer", ukryty tekst dla czytnika ekranu (PRZEWODNIK 4.12).</f:comment>
+<f:section name="ExternalLink"><f:if condition="{title}"><f:then><a class="{class}" href="{url}" target="_blank" rel="noopener noreferrer" title="{title}"><f:render section="LinkInner" arguments="{label: label, arrow: arrow, l: l}" /></a></f:then><f:else><a class="{class}" href="{url}" target="_blank" rel="noopener noreferrer"><f:render section="LinkInner" arguments="{label: label, arrow: arrow, l: l}" /></a></f:else></f:if></f:section>
+
+<f:section name="LinkInner">{label}<f:switch expression="{arrow}"><f:case value="blue"> <f:render section="Arrow" arguments="{color: '#2540C8'}" /></f:case><f:case value="ink"> <f:render section="Arrow" arguments="{color: '#0E1220'}" /></f:case><f:case value="white"> <f:render section="Arrow" arguments="{color: '#fff'}" /></f:case><f:defaultCase></f:defaultCase></f:switch><span class="co-sr"> {l.newTab}</span></f:section>
+
+<f:section name="Arrow"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></f:section>
+
+<f:section name="Logo"><svg width="28" height="28" viewBox="0 0 64 64" fill="none" aria-hidden="true" focusable="false"><path d="M45 13 A23 23 0 1 0 54 39" stroke="#2540C8" stroke-width="6.5" stroke-linecap="round"/><path d="M22 32l7 7 12-14" stroke="#2540C8" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></f:section>
+
+<f:section name="Mark"><f:if condition="{ok}"><f:then><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1E9E58" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 12.5l5 5 11-12"/></svg></f:then><f:else><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#D92D20" stroke-width="3.2" stroke-linecap="round" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></f:else></f:if></f:section>
+</html>

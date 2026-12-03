@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Plik generowany: integrations/typo3/scripts/build-xlf.mjs (źródło: teksty.mjs). Nie edytuj ręcznie. -->
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+	<file source-language="en" target-language="pl" datatype="plaintext" original="EXT:cookieofficer/Resources/Private/Language/locallang.xlf" date="2026-11-21T00:00:00Z" product-name="cookieofficer">
+		<header/>
+		<body>
+			<trans-unit id="badge.connected" resname="badge.connected">
+				<source>Connected · %s</source>
+				<target state="translated">Połączono · %s</target>
+			</trans-unit>
+			<trans-unit id="badge.disconnected" resname="badge.disconnected">
+				<source>Not connected to a CookieOfficer account</source>
+				<target state="translated">Brak połączenia z kontem CookieOfficer</target>
+			</trans-unit>
+			<trans-unit id="top.partner" resname="top.partner">
+				<source>Partner program</source>
+				<target state="translated">Program partnerski</target>
+			</trans-unit>
+			<trans-unit id="top.partnerTitle" resname="top.partnerTitle">
+				<source>Are you an agency, software house or freelancer? Earn up to 40% on every project.</source>
+				<target state="translated">Jesteś agencją, software house'em lub freelancerem? Zarabiaj do 40% na każdym projekcie.</target>
+			</trans-unit>
+			<trans-unit id="top.panel" resname="top.panel">
+				<source>Open the CookieOfficer panel</source>
+				<target state="translated">Otwórz panel CookieOfficer</target>
+			</trans-unit>
+			<trans-unit id="newTab" resname="newTab">
+				<source>(opens in a new tab)</source>
+				<target state="translated">(otwiera się w nowej karcie)</target>
+			</trans-unit>
+			<trans-unit id="tab.overview" resname="tab.overview">
+				<source>Overview</source>
+				<target state="translated">Przegląd</target>
+			</trans-unit>
+			<trans-unit id="tab.settings" resname="tab.settings">
+				<source>Settings</source>
+				<target state="translated">Ustawienia</target>
+			</trans-unit>
+			<trans-unit id="connect.title" resname="connect.title">
+				<source>Add the cookie banner to your site</source>
+				<target state="translated">Dodaj cookie banner na stronie</target>
+			</trans-unit>
+			<trans-unit id="connect.lead" resname="connect.lead">
+				<source>Setup will take you only a few minutes.</source>
+				<target state="translated">Wdrożenie zajmie Ci tylko kilka minut.</target>
+			</trans-unit>
+			<trans-unit id="path.new" resname="path.new">
+				<source>Create a new account</source>
+				<target state="translated">Załóż nowe konto</target>
+			</trans-unit>
+			<trans-unit id="path.newSub" resname="path.newSub">
+				<source>New site or new client</source>
+				<target state="translated">Nowa strona albo nowy klient</target>
+			</trans-unit>
+			<trans-unit id="path.have" resname="path.have">
+				<source>I already have an account</source>
+				<target state="translated">Mam już konto</target>
+			</trans-unit>
+			<trans-unit id="path.haveSub" resname="path.haveSub">
+				<source>The project for this site is already in the panel</source>
+				<target state="translated">Projekt dla tej strony jest już w panelu</target>
+			</trans-unit>
+			<trans-unit id="step" resname="step">
+				<source>Step %1$d of %2$d</source>
+				<target state="translated">Krok %1$d z %2$d</target>
+			</trans-unit>
+			<trans-unit id="step1.title" resname="step1.title">
+				<source>Create a CookieOfficer account</source>
+				<target state="translated">Załóż konto CookieOfficer</target>
+			</trans-unit>
+			<trans-unit id="step1.text" resname="step1.text">
+				<source>Create a CookieOfficer project for: %s. A free plan is available.</source>
+				<target state="translated">Załóż w CookieOfficer projekt dla: %s. Plan darmowy jest dostępny.</target>
+			</trans-unit>
+			<trans-unit id="step1.textNoHost" resname="step1.textNoHost">
+				<source>Create a CookieOfficer project for this site. A free plan is available.</source>
+				<target state="translated">Załóż w CookieOfficer projekt dla tej strony. Plan darmowy jest dostępny.</target>
+			</trans-unit>
+			<trans-unit id="step1.button" resname="step1.button">
+				<source>Create account</source>
+				<target state="translated">Załóż konto</target>
+			</trans-unit>
+			<trans-unit id="step2.label" resname="step2.label">
+				<source>Paste your project ID</source>
+				<target state="translated">Wklej identyfikator projektu</target>
+			</trans-unit>
+			<trans-unit id="step2.button" resname="step2.button">
+				<source>Connect</source>
+				<target state="translated">Połącz</target>
+			</trans-unit>
+			<trans-unit id="step2.help" resname="step2.help">
+				<source>You will find it in the panel, on the %s page.</source>
+				<target state="translated">Znajdziesz go w panelu, na stronie %s.</target>
+			</trans-unit>
+			<trans-unit id="step2.helpLink" resname="step2.helpLink">
+				<source>Installation</source>
+				<target state="translated">Instalacja</target>
+			</trans-unit>
+			<trans-unit id="step2.idHelp" resname="step2.idHelp">
+				<source>How to find the project ID</source>
+				<target state="translated">Jak znaleźć identyfikator projektu</target>
+			</trans-unit>
+			<trans-unit id="msg.empty" resname="msg.empty">
+				<source>Enter your project ID.</source>
+				<target state="translated">Wpisz identyfikator projektu.</target>
+			</trans-unit>
+			<trans-unit id="msg.badFormat" resname="msg.badFormat">
+				<source>Invalid project ID. Enter an ID in the co-xxxxxxxx format.</source>
+				<target state="translated">Nieprawidłowy identyfikator projektu. Wpisz identyfikator w formacie co-xxxxxxxx.</target>
+			</trans-unit>
+			<trans-unit id="msg.notFound" resname="msg.notFound">
+				<source>No project with this ID was found. Copy it again from the CookieOfficer panel, on the Installation page.</source>
+				<target state="translated">Nie znaleziono projektu o tym identyfikatorze. Skopiuj go ponownie z panelu CookieOfficer, ze strony Instalacja.</target>
+			</trans-unit>
+			<trans-unit id="msg.saved" resname="msg.saved">
+				<source>Settings saved.</source>
+				<target state="translated">Ustawienia zostały zapisane.</target>
+			</trans-unit>
+			<trans-unit id="msg.saveFailed" resname="msg.saveFailed">
+				<source>Could not save the settings. Please try again in a moment. Error code: T3-1.</source>
+				<target state="translated">Nie udało się zapisać ustawień. Spróbuj ponownie za chwilę. Kod błędu: T3-1.</target>
+			</trans-unit>
+			<trans-unit id="msg.noSite" resname="msg.noSite">
+				<source>Choose the site again from the list.</source>
+				<target state="translated">Wybierz witrynę ponownie z listy.</target>
+			</trans-unit>
+			<trans-unit id="status.title" resname="status.title">
+				<source>Setup status</source>
+				<target state="translated">Stan wdrożenia</target>
+			</trans-unit>
+			<trans-unit id="status.checkedAgo" resname="status.checkedAgo">
+				<source>Checked %s ago</source>
+				<target state="translated">Sprawdzono %s temu</target>
+			</trans-unit>
+			<trans-unit id="status.lead" resname="status.lead">
+				<source>Our scanner will check your site and assess whether the tool is set up correctly.</source>
+				<target state="translated">Nasz skaner zweryfikuje stronę i oceni poprawność wdrożenia narzędzia.</target>
+			</trans-unit>
+			<trans-unit id="status.check" resname="status.check">
+				<source>Check the setup</source>
+				<target state="translated">Sprawdź instalację</target>
+			</trans-unit>
+			<trans-unit id="status.checkAgain" resname="status.checkAgain">
+				<source>Check the setup again</source>
+				<target state="translated">Sprawdź instalację ponownie</target>
+			</trans-unit>
+			<trans-unit id="error.ssl" resname="error.ssl">
+				<source>Could not load the site: the SSL certificate is invalid. Check it with your hosting company.</source>
+				<target state="translated">Nie udało się pobrać strony: certyfikat SSL jest niewłaściwy. Zweryfikuj go z firmą hostingową.</target>
+			</trans-unit>
+			<trans-unit id="error.server" resname="error.server">
+				<source>A server error occurred on the site (%s). Check that maintenance mode is not turned on and try again.</source>
+				<target state="translated">Na stronie pojawił się błąd serwera (%s). Sprawdź, czy nie jest włączony tryb konserwacji, i spróbuj ponownie.</target>
+			</trans-unit>
+			<trans-unit id="error.other" resname="error.other">
+				<source>Could not load the site (%s). Check that the site is not protected by a password or a firewall.</source>
+				<target state="translated">Nie udało się pobrać strony (%s). Sprawdź, czy strona nie jest zablokowana hasłem albo przez zaporę.</target>
+			</trans-unit>
+			<trans-unit id="check.project.title" resname="check.project.title">
+				<source>Project in the CookieOfficer panel</source>
+				<target state="translated">Projekt w panelu CookieOfficer</target>
+			</trans-unit>
+			<trans-unit id="check.project.bad" resname="check.project.bad">
+				<source>No project with this ID was found. Copy it again from the CookieOfficer panel, on the Installation page.</source>
+				<target state="translated">Nie znaleziono projektu o tym identyfikatorze. Skopiuj go ponownie z panelu CookieOfficer, ze strony Instalacja.</target>
+			</trans-unit>
+			<trans-unit id="check.script.title" resname="check.script.title">
+				<source>CookieOfficer on the site</source>
+				<target state="translated">Obecność CookieOfficer’a na stronie</target>
+			</trans-unit>
+			<trans-unit id="check.script.ok" resname="check.script.ok">
+				<source>Added correctly to the page code</source>
+				<target state="translated">Dodany poprawnie w kodzie strony</target>
+			</trans-unit>
+			<trans-unit id="check.script.bad" resname="check.script.bad">
+				<source>The CookieOfficer script has not been added to the page code. Clear the cache and check again.</source>
+				<target state="translated">Skrypt CookieOfficer’a nie został dodany w kodzie strony. Wyczyść cache i sprawdź ponownie.</target>
+			</trans-unit>
+			<trans-unit id="check.first.title" resname="check.first.title">
+				<source>Location of the CookieOfficer script on the site</source>
+				<target state="translated">Lokalizacja skryptu CookieOfficer’a na stronie</target>
+			</trans-unit>
+			<trans-unit id="check.first.ok" resname="check.first.ok">
+				<source>Added correctly in the head section</source>
+				<target state="translated">Dodany poprawnie w sekcji head</target>
+			</trans-unit>
+			<trans-unit id="check.first.bad" resname="check.first.bad">
+				<source>Another script runs before the CookieOfficer script%s.</source>
+				<target state="translated">Przed skryptem CookieOfficer’a uruchamiany jest inny skrypt%s.</target>
+			</trans-unit>
+			<trans-unit id="check.gcm.title" resname="check.gcm.title">
+				<source>Google Consent Mode v2</source>
+				<target state="translated">Google Consent Mode v2</target>
+			</trans-unit>
+			<trans-unit id="check.gcm.ok" resname="check.gcm.ok">
+				<source>The default consent state is set before Google tags</source>
+				<target state="translated">Zgoda domyślna stoi przed tagami Google</target>
+			</trans-unit>
+			<trans-unit id="check.gcm.bad" resname="check.gcm.bad">
+				<source>The default consent state was not found in the page code. Clear the site cache and check again.</source>
+				<target state="translated">Nie odnaleziono domyślnego stanu zgód w kodzie strony. Wyczyść cache strony i sprawdź ponownie.</target>
+			</trans-unit>
+			<trans-unit id="time.minute" resname="time.minute">
+				<source>minute</source>
+				<target state="translated">minutę</target>
+			</trans-unit>
+			<trans-unit id="time.minutes2" resname="time.minutes2">
+				<source>minutes</source>
+				<target state="translated">minuty</target>
+			</trans-unit>
+			<trans-unit id="time.minutes5" resname="time.minutes5">
+				<source>minutes</source>
+				<target state="translated">minut</target>
+			</trans-unit>
+			<trans-unit id="time.hour" resname="time.hour">
+				<source>hour</source>
+				<target state="translated">godzinę</target>
+			</trans-unit>
+			<trans-unit id="time.hours2" resname="time.hours2">
+				<source>hours</source>
+				<target state="translated">godziny</target>
+			</trans-unit>
+			<trans-unit id="time.hours5" resname="time.hours5">
+				<source>hours</source>
+				<target state="translated">godzin</target>
+			</trans-unit>
+			<trans-unit id="time.day" resname="time.day">
+				<source>day</source>
+				<target state="translated">dzień</target>
+			</trans-unit>
+			<trans-unit id="time.days2" resname="time.days2">
+				<source>days</source>
+				<target state="translated">dni</target>
+			</trans-unit>
+			<trans-unit id="time.days5" resname="time.days5">
+				<source>days</source>
+				<target state="translated">dni</target>
+			</trans-unit>
+			<trans-unit id="look.title" resname="look.title">
+				<source>Banner look and texts</source>
+				<target state="translated">Wygląd i teksty banera</target>
+			</trans-unit>
+			<trans-unit id="look.text" resname="look.text">
+				<source>You edit these elements in the CookieOfficer panel.</source>
+				<target state="translated">Te elementy edytujesz w panelu CookieOfficer.</target>
+			</trans-unit>
+			<trans-unit id="look.link" resname="look.link">
+				<source>Go to the panel</source>
+				<target state="translated">Przejdź do panelu</target>
+			</trans-unit>
+			<trans-unit id="extras.title" resname="extras.title">
+				<source>Additional elements</source>
+				<target state="translated">Dodatkowe elementy</target>
+			</trans-unit>
+			<trans-unit id="decl.title" resname="decl.title">
+				<source>Cookie declaration</source>
+				<target state="translated">Deklaracja plików cookies</target>
+			</trans-unit>
+			<trans-unit id="decl.text" resname="decl.text">
+				<source>Add it on your privacy policy page as a Cookie declaration content element (CookieOfficer group in the new content element wizard). The cookie table is filled in by the scan.</source>
+				<target state="translated">Dodaj na stronie polityki prywatności jako element treści „Deklaracja plików cookies” (grupa CookieOfficer w kreatorze nowego elementu). Tabelę plików cookies uzupełnia skanowanie.</target>
+			</trans-unit>
+			<trans-unit id="decl.link" resname="decl.link">
+				<source>How the cookie declaration works</source>
+				<target state="translated">Jak działa deklaracja cookies</target>
+			</trans-unit>
+			<trans-unit id="link.title" resname="link.title">
+				<source>Cookie settings link</source>
+				<target state="translated">Link „Ustawienia plików cookies”</target>
+			</trans-unit>
+			<trans-unit id="link.text" resname="link.text">
+				<source>Add a custom link with the address %s on your site.</source>
+				<target state="translated">Dodaj na stronie własny odnośnik z adresem %s.</target>
+			</trans-unit>
+			<trans-unit id="link.default" resname="link.default">
+				<source>Cookie settings</source>
+				<target state="translated">Ustawienia plików cookies</target>
+			</trans-unit>
+			<trans-unit id="settings.title" resname="settings.title">
+				<source>Settings</source>
+				<target state="translated">Ustawienia</target>
+			</trans-unit>
+			<trans-unit id="settings.idLabel" resname="settings.idLabel">
+				<source>Project ID</source>
+				<target state="translated">Identyfikator projektu</target>
+			</trans-unit>
+			<trans-unit id="settings.change" resname="settings.change">
+				<source>Change</source>
+				<target state="translated">Zmień</target>
+			</trans-unit>
+			<trans-unit id="settings.disconnect" resname="settings.disconnect">
+				<source>Disconnect</source>
+				<target state="translated">Rozłącz</target>
+			</trans-unit>
+			<trans-unit id="settings.confirm" resname="settings.confirm">
+				<source>Are you sure? The cookie banner will not be added to your site.</source>
+				<target state="translated">Jesteś pewny? Na Twojej stronie nie będzie dodany cookie baner.</target>
+			</trans-unit>
+			<trans-unit id="settings.cancel" resname="settings.cancel">
+				<source>Cancel</source>
+				<target state="translated">Anuluj</target>
+			</trans-unit>
+			<trans-unit id="gcm.desc" resname="gcm.desc">
+				<source>A Google Consent Mode code with the default consent state (default) will be added to the site. Turn this off if this code is already added in another extension, in TypoScript or in GTM.</source>
+				<target state="translated">Na stronie zostanie dodany kod Google Consent Mode z domyślnym stanem zgody (default). Wyłącz, jeśli ten kod jest już dodany w innym rozszerzeniu, w TypoScript albo w GTM.</target>
+			</trans-unit>
+			<trans-unit id="adv.summary" resname="adv.summary">
+				<source>Advanced options</source>
+				<target state="translated">Opcje zaawansowane</target>
+			</trans-unit>
+			<trans-unit id="hideAdmins.title" resname="hideAdmins.title">
+				<source>Hide the banner for logged-in administrators</source>
+				<target state="translated">Ukryj baner dla zalogowanych administratorów</target>
+			</trans-unit>
+			<trans-unit id="hideAdmins.desc" resname="hideAdmins.desc">
+				<source>CookieOfficer will not be displayed for logged-in administrators.</source>
+				<target state="translated">CookieOfficer nie będzie wyświetlał się dla zalogowanych administratorów.</target>
+			</trans-unit>
+			<trans-unit id="lang.title" resname="lang.title">
+				<source>TYPO3 site languages sync</source>
+				<target state="translated">Synchronizacja z językami witryny TYPO3</target>
+			</trans-unit>
+			<trans-unit id="lang.desc" resname="lang.desc">
+				<source>Banner texts will match the page language, as long as that language has been added to the project in the CookieOfficer panel.</source>
+				<target state="translated">Treści na banerze będą zgodne z językiem strony, o ile ten język dodano do projektu w panelu CookieOfficer.</target>
+			</trans-unit>
+			<trans-unit id="debug.title" resname="debug.title">
+				<source>Debug mode</source>
+				<target state="translated">Tryb debugowania</target>
+			</trans-unit>
+			<trans-unit id="debug.desc" resname="debug.desc">
+				<source>Opens the site with the ?co_debug=1 parameter. With this setting, you can see how the tool works in the browser console.</source>
+				<target state="translated">Otwiera stronę z parametrem ?co_debug=1. Dzięki temu ustawieniu w konsoli przeglądarki widać działanie narzędzia.</target>
+			</trans-unit>
+			<trans-unit id="debug.button" resname="debug.button">
+				<source>Open the site</source>
+				<target state="translated">Otwórz stronę</target>
+			</trans-unit>
+			<trans-unit id="settings.save" resname="settings.save">
+				<source>Save changes</source>
+				<target state="translated">Zapisz zmiany</target>
+			</trans-unit>
+			<trans-unit id="foot.by" resname="foot.by">
+				<source>CookieOfficer by DataWolves</source>
+				<target state="translated">CookieOfficer by DataWolves</target>
+			</trans-unit>
+			<trans-unit id="foot.docs" resname="foot.docs">
+				<source>Documentation</source>
+				<target state="translated">Dokumentacja</target>
+			</trans-unit>
+			<trans-unit id="foot.help" resname="foot.help">
+				<source>Help</source>
+				<target state="translated">Pomoc</target>
+			</trans-unit>
+			<trans-unit id="foot.feedback" resname="foot.feedback">
+				<source>Help us improve the extension</source>
+				<target state="translated">Pomóż nam ulepszyć rozszerzenie</target>
+			</trans-unit>
+			<trans-unit id="sites.all" resname="sites.all">
+				<source>All sites</source>
+				<target state="translated">Wszystkie witryny</target>
+			</trans-unit>
+			<trans-unit id="sites.title" resname="sites.title">
+				<source>Choose a TYPO3 site</source>
+				<target state="translated">Wybierz witrynę TYPO3</target>
+			</trans-unit>
+			<trans-unit id="sites.lead" resname="sites.lead">
+				<source>This TYPO3 installation has several sites. Choose the one you want to connect.</source>
+				<target state="translated">Ta instalacja TYPO3 ma kilka witryn. Wybierz tę, którą chcesz podłączyć.</target>
+			</trans-unit>
+			<trans-unit id="sites.choose" resname="sites.choose">
+				<source>Choose</source>
+				<target state="translated">Wybierz</target>
+			</trans-unit>
+			<trans-unit id="sites.none" resname="sites.none">
+				<source>This TYPO3 installation has no site yet. Add a site in the Sites module and come back here.</source>
+				<target state="translated">Ta instalacja TYPO3 nie ma jeszcze żadnej witryny. Dodaj witrynę w module Sites i wróć tutaj.</target>
+			</trans-unit>
+			<trans-unit id="notice.text" resname="notice.text">
+				<source>CookieOfficer: your cookie banner is not active on the site.</source>
+				<target state="translated">CookieOfficer: Twój cookie baner nie jest aktywny na stronie.</target>
+			</trans-unit>
+			<trans-unit id="notice.button" resname="notice.button">
+				<source>Go to settings</source>
+				<target state="translated">Przejdź do ustawień</target>
+			</trans-unit>
+			<trans-unit id="cli.connected" resname="cli.connected">
+				<source>Connected · %s</source>
+				<target state="translated">Połączono · %s</target>
+			</trans-unit>
+			<trans-unit id="cli.gcmOn" resname="cli.gcmOn">
+				<source>Google Consent Mode v2: on</source>
+				<target state="translated">Google Consent Mode v2: włączony</target>
+			</trans-unit>
+			<trans-unit id="cli.gcmOff" resname="cli.gcmOff">
+				<source>Google Consent Mode v2: off</source>
+				<target state="translated">Google Consent Mode v2: wyłączony</target>
+			</trans-unit>
+			<trans-unit id="cli.chooseSite" resname="cli.chooseSite">
+				<source>This TYPO3 installation has several sites. Add the site identifier: %s.</source>
+				<target state="translated">Ta instalacja TYPO3 ma kilka witryn. Dodaj identyfikator witryny: %s.</target>
+			</trans-unit>
+			<trans-unit id="cli.unknownSite" resname="cli.unknownSite">
+				<source>There is no site with this identifier: %s.</source>
+				<target state="translated">Nie ma witryny o tym identyfikatorze: %s.</target>
+			</trans-unit>
+			<trans-unit id="cli.declarations" resname="cli.declarations">
+				<source>Delete or hide the Cookie declaration content elements before you remove the extension. Otherwise these pages show a TYPO3 error message. Pages: %s.</source>
+				<target state="translated">Przed usunięciem rozszerzenia usuń albo ukryj elementy „Deklaracja plików cookies”. Inaczej na tych stronach pojawi się komunikat błędu TYPO3. Strony: %s.</target>
+			</trans-unit>
+		</body>
+	</file>
+</xliff>
