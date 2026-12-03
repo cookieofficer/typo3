@@ -4,6 +4,8 @@ This is the official TYPO3 extension for CookieOfficer, a consent management pla
 
 The extension adds the CookieOfficer script at the very top of the head section on every page. The banner, the cookie scan, consent categories, languages and the consent log are managed in the CookieOfficer panel, so you change them there and the site picks them up without clearing the cache.
 
+![CookieOfficer cookie consent banner on a TYPO3 site](https://raw.githubusercontent.com/cookieofficer/typo3/main/.github/images/typo3-1-banner.png)
+
 ## What the extension does on your site
 
 * adds the CookieOfficer cookie banner to every page of a connected site,
@@ -16,6 +18,14 @@ The extension adds the CookieOfficer script at the very top of the head section 
 * command line: `typo3 cookieofficer:connect`, `cookieofficer:status` and `cookieofficer:disconnect`.
 
 What you manage in the CookieOfficer panel: banner look and texts in 71 languages, geo rules, the cookie scan and categories, the consent log with downloadable proof of consent and consent analytics.
+
+## Screenshots
+
+![Connect your site: paste the project ID in Sites > CookieOfficer](https://raw.githubusercontent.com/cookieofficer/typo3/main/.github/images/typo3-2-connect.png)
+
+![Setup status: the extension checks the CookieOfficer script on the site](https://raw.githubusercontent.com/cookieofficer/typo3/main/.github/images/typo3-3-setup-status.png)
+
+![Google Consent Mode v2 settings with advanced options per signal](https://raw.githubusercontent.com/cookieofficer/typo3/main/.github/images/typo3-4-consent-mode.png)
 
 ## Requirements
 
