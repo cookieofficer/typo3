@@ -1,6 +1,6 @@
 # CookieOfficer
 
-This is the official TYPO3 extension for CookieOfficer, a consent management platform (CMP). It connects your TYPO3 sites to your CookieOfficer projects. You need a CookieOfficer account: there is a free plan for smaller sites, and paid plans can be tested free for 14 days.
+This is the official TYPO3 extension for CookieOfficer, a consent management platform (CMP). It connects your TYPO3 sites to your CookieOfficer projects. You need a CookieOfficer account: there is a free plan for smaller sites, and paid plans can be tested free for 14 days. More about CookieOfficer for TYPO3: [cookieofficer.com/integrations/typo3](https://cookieofficer.com/integrations/typo3?utm_source=typo3&utm_medium=plugin).
 
 The extension adds the CookieOfficer script at the very top of the head section on every page. The banner, the cookie scan, consent categories, languages and the consent log are managed in the CookieOfficer panel, so you change them there and the site picks them up without clearing the cache.
 
